@@ -62,24 +62,6 @@ pip install numpy scipy scikit-fuzzy matplotlib
 
 For **C/C++/Java** programs, simply compile using your preferred compiler (e.g., `gcc`, `g++`, or `javac`).
 
-### 🧩 Folder Usage Convention
-
-Each assignment folder should contain:
-
-* `main.py` or `main.cpp/java` — core implementation
-* `README.md` — short explanation and instructions
-* `data/` — optional dataset (if required)
-* `results/` — outputs, plots, or screenshots
-
----
-
-## ✅ What’s Included in This Repo
-
-* `README.md` — main project documentation (this file)
-* `assignments.csv` — machine-readable list of assignment titles
-* `assignments.json` — structured JSON version of the assignment list
-* `assignments.md` — simple markdown list for quick reference
-
 ---
 
 ## 🧠 Learning Outcomes
